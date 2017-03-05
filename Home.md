@@ -12,7 +12,5 @@ I don't want the choice to select cruiser or destroyer from my menu of placing s
 
 Confirmation:
 
-Remove the creation of cruiser & destroyer ship types in the backend for user & server. Check that on the front end the user does not have the option to place a cruiser or a destroyer. Check via unit tests that the backend /server has not deployed its own cruiser or destroyer on the game board. 
-
-Check that the player has the option of adding civilian ships from the place ship menu. 
+Remove the creation of cruiser & destroyer ship types in the backend for user & server. Check that on the front end the user does not have the option to place a cruiser or a destroyer. Check that the player has the option of adding civilian ships from the place ship menu via the front end. Check that a scan does not reveal the location of a submarine or battleship for the user. There is a unit test to verify this on the backend. Check that a civilian ships sinks after taking 1 hit regardless of its length on the front end.
  
