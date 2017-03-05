@@ -15,3 +15,4 @@ Confirmation:
 Remove the creation of cruiser & destroyer ship types in the backend for user & server. Check that on the front end the user does not have the option to place a cruiser or a destroyer. Check via unit tests that the backend /server has not deployed its own cruiser or destroyer on the game board. 
 
 Check that the player has the option of adding civilian ships from the place ship menu. 
+ 
